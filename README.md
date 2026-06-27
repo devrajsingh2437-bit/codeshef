@@ -1,6 +1,14 @@
 # CodeChef Contest Control Center (C4)
 
-A production-grade, interactive administrator command center and dashboard designed for monitoring, auditing, and managing competitive programming contests. Built with **Next.js (App Router)**, **React**, **TypeScript**, **Tailwind CSS**, **Zustand**, **Framer Motion**, and **Recharts**.
+[![Vercel Deployment](https://img.shields.io/badge/Vercel-Deployed-black?style=for-the-badge&logo=vercel&logoColor=white)](https://codechef-peach.vercel.app/)
+[![Next.js](https://img.shields.io/badge/Next.js-16.2-black?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
+[![React](https://img.shields.io/badge/React-19.0-blue?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.0-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+
+A production-grade, highly interactive administrator command center and dashboard designed for monitoring, auditing, and managing competitive programming contests in real-time. Built using a modern frontend stack with **Next.js (App Router)**, **React**, **TypeScript**, **Tailwind CSS**, **Zustand**, **Framer Motion**, and **Recharts**.
+
+🌐 **Live Demo:** [https://codechef-peach.vercel.app/](https://codechef-peach.vercel.app/)
 
 ---
 
@@ -18,7 +26,7 @@ A production-grade, interactive administrator command center and dashboard desig
 
 ### 3. Contest Freeze Mode
 * **Countdown Progression**: Enters Freeze mode automatically in the last hour of the contest, or manually at any time.
-* **Frozen Standings View**: Leaderboard entries Made during freeze remain marked as "pending freeze" (indicated by `?` badges) and standings updates are suppressed.
+* **Frozen Standings View**: Leaderboard entries made during freeze remain marked as "pending freeze" (indicated by `?` badges) and standings updates are suppressed.
 * **Admin Overrides**: Administrators can toggle between the **Public Frozen View** and the **Admin Live Standings View** to inspect real results before unfreezing.
 
 ### 4. Submission Monitor & Stream Simulator
@@ -34,7 +42,7 @@ A production-grade, interactive administrator command center and dashboard desig
 
 ## 🛠️ Tech Stack & Architecture
 
-* **Next.js (App Router)**: Hybrid routing and layout shell.
+* **Next.js (App Router)**: Hybrid routing, layout shell, and optimized build.
 * **Zustand**: Clean, centralized store containing contest timelines, participant status, submissions, and layout states. Uses **persist middleware** to cache state in LocalStorage.
 * **Framer Motion**: Custom dialog animations, slide layouts, timeline notifications, and spring-based grid list rearrangements.
 * **Recharts**: Responsive data visualization.
@@ -62,10 +70,11 @@ src/
 
 ## ⌨️ Keyboard Shortcuts
 
-All shortcuts use the **`Alt`** modifier key:
+All shortcuts use the specified modifiers to quickly navigate and manage the command center:
 
 | Shortcut | Action |
 | :--- | :--- |
+| `Ctrl + K` | Open Command Palette |
 | `Alt + D` | Navigate to Dashboard |
 | `Alt + L` | Navigate to Live Standings |
 | `Alt + S` | Navigate to Submission Feed |
