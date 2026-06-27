@@ -21,7 +21,6 @@ import {
   ChevronRight,
   Bell,
   Search,
-  Command,
   HelpCircle,
   Sparkles,
   Award,
@@ -327,7 +326,8 @@ export default function Shell({ activeTab, setActiveTab, children }: ShellProps)
               Search or command...
             </span>
             <kbd className="hidden sm:inline-flex items-center space-x-0.5 border border-slate-250/50 dark:border-slate-700 bg-white dark:bg-slate-800 px-1.5 py-0.5 rounded text-[8px] font-bold font-mono text-slate-400 dark:text-slate-500">
-              <Command className="h-2 w-2" />
+              <span>Ctrl</span>
+              <span>+</span>
               <span>K</span>
             </kbd>
           </div>
