@@ -38,7 +38,7 @@ A production-grade, highly interactive administrator command center and real-tim
 ## 🌐 Live Demo
 
 - **Production Deployment Link:** [https://codechef-peach.vercel.app/](https://codechef-peach.vercel.app/)
-- **GitHub Repository:** [https://github.com/devraj/codeshef](https://github.com/devrajsingh2437-bit/codechef)
+- **GitHub Repository:** [https://github.com/devraj/codechef](https://github.com/devrajsingh2437-bit/codechef)
 
 ### 📸 Interface Tour
 
