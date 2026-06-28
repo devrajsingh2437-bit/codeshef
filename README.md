@@ -526,6 +526,6 @@ This application runs entirely on client-side state. **No environment variables 
 ---
 
 ## 📬 Contact
-- **GitHub**: [github.com/devraj](https://github.com/devraj)
-- **LinkedIn**: [linkedin.com/in/devraj-placeholder](https://linkedin.com/in/devraj-placeholder)
-- **Email**: [devraj.coder.placeholder@gmail.com](mailto:devraj.coder.placeholder@gmail.com)
+- **GitHub**: [github.com/devraj](https://github.com/devrajsingh2437-bit)
+- **LinkedIn**: [linkedin.com/in/devraj-placeholder](https://www.linkedin.com/in/devraj-singh-3048b439a/)
+- **Email**: [devraj.coder.placeholder@gmail.com](mailto:devrajsingh.2437@gmail.com)
